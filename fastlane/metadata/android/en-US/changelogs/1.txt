@@ -1,0 +1,5 @@
+TelaCam v1.0.0
+- Low-latency HDMI USB OTG capture viewer with MJPEG priority.
+- Hardware resolution selector up to 1080p 60FPS and aspect ratio modes.
+- Instant JPG snapshot and MP4 recording to MediaStore.
+- Offline privacy hardening with minimal permissions.

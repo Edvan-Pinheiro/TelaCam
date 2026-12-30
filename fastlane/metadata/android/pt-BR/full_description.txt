@@ -1,0 +1,9 @@
+O TelaCam transforma celulares e tablets Android com suporte USB OTG (USB Host) em monitores HDMI portateis usando placas de captura USB UVC.
+
+Recursos Principais:
+- Visualizacao de baixa latencia com deteccao automatica de placas UVC e prioridade para fluxo MJPEG.
+- Seletor de resolucao compativel com 1080p 60FPS, 720p 60FPS, 2K e 4K conforme o hardware.
+- Ajustes de proporcao (16:9, 4:3, Ajustar e Expandir), espelhamento horizontal e tela cheia.
+- Captura instantanea de fotos JPG em Pictures/TelaCam e gravacao de video MP4 em Movies/TelaCam via MediaStore.
+- Controle seguro de audio HDMI dentro do aplicativo sem alterar o volume global do sistema.
+- 100% offline, sem permissao de internet, sem anuncios e sem bibliotecas de rastreamento.

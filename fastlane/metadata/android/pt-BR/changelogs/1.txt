@@ -1,0 +1,5 @@
+TelaCam v1.0.0
+- Visualizador USB OTG UVC de baixa latencia com prioridade MJPEG.
+- Seletor de resolucao ate 1080p 60FPS e modos de proporcao.
+- Foto JPG instantanea e gravacao MP4 direto no MediaStore.
+- Privacidade 100% offline com permissoes minimas.

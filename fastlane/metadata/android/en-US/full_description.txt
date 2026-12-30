@@ -1,0 +1,9 @@
+TelaCam turns Android phones and tablets with USB OTG (USB Host) support into portable HDMI monitors using USB UVC capture cards.
+
+Key Features:
+- Low-latency UVC preview with automatic USB capture card detection and MJPEG stream priority for smooth frame rates.
+- Flexible resolution selector supporting 1080p 60FPS, 720p 60FPS, 2K, and 4K hardware profiles.
+- Aspect ratio controls (16:9, 4:3, Fit, Fill), horizontal mirror toggle, and immersive fullscreen toggle.
+- Instant JPG photo capture saved to Pictures/TelaCam and MP4 video recording saved to Movies/TelaCam via MediaStore.
+- Safe HDMI audio mute control in the app UI without leaking mute state to Android system volume.
+- 100% offline with zero internet permissions, zero analytics, and zero proprietary tracking libraries.
