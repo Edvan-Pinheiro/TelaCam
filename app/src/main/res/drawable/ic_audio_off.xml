@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Speaker Body -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/text_dim"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M11,5L6,9H2v6h4l5,4V5z" />
+    <!-- Mute Cross / Slash -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/status_recording"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M23,9l-6,6M17,9l6,6" />
+</vector>

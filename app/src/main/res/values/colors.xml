@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pure Black OLED Theme requested by user -->
+    <color name="brand_emerald_darkest">#000000</color>
+    <color name="brand_emerald_dark">#0A0A0A</color>
+    <color name="brand_emerald_surface">#141414</color>
+    <color name="brand_emerald_surface_highlight">#1E1E1E</color>
+    <color name="brand_emerald_border">#2A2A2A</color>
+    <color name="brand_emerald_border_glow">#10B981</color>
+    
+    <!-- Accent colors from icon.jpg -->
+    <color name="brand_emerald_accent">#10B981</color>
+    <color name="brand_emerald_accent_bright">#34D399</color>
+    <color name="brand_emerald_mint">#A7F3D0</color>
+    <color name="brand_emerald_mint_light">#E0F2E9</color>
+    
+    <!-- Minimalist dark glass tokens -->
+    <color name="glass_background">#E6080808</color>
+    <color name="glass_background_translucent">#B3050505</color>
+    <color name="glass_card">#E6101010</color>
+    <color name="glass_pill">#99181818</color>
+    <color name="glass_pill_active">#2E10B981</color>
+    <color name="glass_pill_recording">#33EF4444</color>
+    <color name="glass_border">#2E34D399</color>
+    <color name="glass_border_active">#B310B981</color>
+
+    <!-- State and Functional colors -->
+    <color name="status_connected">#10B981</color>
+    <color name="status_recording">#EF4444</color>
+    <color name="status_recording_glow">#80EF4444</color>
+    <color name="status_warning">#F59E0B</color>
+    <color name="status_disconnected">#6B7280</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#D1FAE5</color>
+    <color name="text_muted">#9CA3AF</color>
+    <color name="text_dim">#94A3B8</color>
+    <color name="text_dark">#000000</color>
+
+    <color name="black_overlay">#80000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TelaCam</string>
+    <string name="no_device_connected">Nenhuma placa detectada</string>
+    <string name="status_no_signal">Sem sinal</string>
+    <string name="plug_capture_card">Conecte a placa de captura HDMI via USB OTG</string>
+    <string name="detect_usb_card">Conectar USB</string>
+    <string name="searching_devices">Buscando…</string>
+    <string name="device_connected">Conectado</string>
+    <string name="resolution">Resolução</string>
+    <string name="select_resolution">Resolução</string>
+    <string name="select_device">Dispositivos USB</string>
+    <string name="aspect_ratio">Proporção</string>
+    <string name="snapshot">Capturar Foto</string>
+    <string name="snapshot_success">Foto salva na Galeria</string>
+    <string name="snapshot_error">Não foi possível salvar a foto</string>
+    <string name="record">Gravar Vídeo</string>
+    <string name="recording_started">Gravando vídeo</string>
+    <string name="recording_stopped">Vídeo salvo na Galeria</string>
+    <string name="recording_error">Erro na gravação</string>
+    <string name="audio_capture">Áudio HDMI</string>
+    <string name="audio_enabled">Áudio HDMI ativado</string>
+    <string name="audio_disabled">Áudio HDMI silenciado</string>
+    <string name="developer_website">edvan.org</string>
+    <string name="developer_site_prompt">Abrir edvan.org no navegador?</string>
+    <string name="developer_site_action">Acessar site</string>
+    <string name="mirror_h">Espelhar</string>
+    <string name="fullscreen">Tela Cheia</string>
+    <string name="exit_fullscreen">Sair da Tela Cheia</string>
+    <string name="resolution_auto">Auto</string>
+    <string name="permission_required">Permissão necessária para exibir o vídeo USB</string>
+    <string name="close">Fechar</string>
+</resources>

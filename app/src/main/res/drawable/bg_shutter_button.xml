@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/brand_emerald_mint">
+    <item>
+        <layer-list>
+            <!-- Outer Ring -->
+            <item>
+                <shape android:shape="oval">
+                    <solid android:color="#2610B981" />
+                    <stroke
+                        android:width="2.5dp"
+                        android:color="@color/brand_emerald_accent_bright" />
+                </shape>
+            </item>
+            <!-- Inner Solid Circle -->
+            <item
+                android:bottom="5dp"
+                android:left="5dp"
+                android:right="5dp"
+                android:top="5dp">
+                <shape android:shape="oval">
+                    <solid android:color="@color/text_primary" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</ripple>
